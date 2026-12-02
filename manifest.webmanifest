@@ -1,0 +1,15 @@
+{
+  "name": "孔孟月刊",
+  "short_name": "孔孟月刊",
+  "description": "《孔孟月刊》電子版",
+  "lang": "zh-Hant",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf7f0",
+  "theme_color": "#f3f3f5",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
